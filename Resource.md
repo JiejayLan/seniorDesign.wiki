@@ -2,6 +2,6 @@
 - [Analyzing 🔝 20k Github Repositories](https://medium.appbase.io/analyzing-20k-github-repositories-af76de21c3fc)
 How to use elasticSearch to store and build a simple search engine API
 
-- [appbaseio-apps](https://appbaseio-apps.github.io/gitxplore/?stars=%7B"start"%3A1500%2C"end"%3A2000%7D&language=Java)
+- [appbaseio-apps](https://appbaseio-apps.github.io/gitxplore/?stars=%7B"start"%3A1500%2C"end"%3A2000%7D&language=Java) An example by using appbase and elasticSearch
 
 - [GitHub User insights](https://towardsdatascience.com/github-user-insights-using-github-api-data-collection-and-analysis-5b7dca1ab214)
