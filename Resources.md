@@ -18,4 +18,4 @@ How to use elasticSearch to store and build a simple search engine API
 - [Github-Stars-Predictor](https://github.com/Doodies/Github-Stars-Predictor) It's a github repo star predictor that tries to predict the stars of any github repository having greater than 100 stars. It predicts based on the owner/organization's status and activities (commits, forks, comments, branches, update rate, etc.)
 
 ### Dataset
-- [kaggle training dataset]https://www.kaggle.com/librariesdotio/libraries-io
+- [kaggle training dataset](https://www.kaggle.com/librariesdotio/libraries-io)
