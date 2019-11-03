@@ -15,6 +15,7 @@ How to use elasticSearch to store and build a simple search engine API
 
 ### Dataset
 - [kaggle training dataset](https://www.kaggle.com/librariesdotio/libraries-io)
+- [History dataset](https://libraries.io/data)
 - [bigquery doc: Quotas and limits](https://www.kaggle.com/product-feedback/48573)
 - [How to query BigQuery datasets on Kaggle: Resources & documentation](https://cloud.google.com/bigquery/quotas)
 - [commit a kernal for downloading a file](https://www.kaggle.com/szamil/where-is-my-output-file)
